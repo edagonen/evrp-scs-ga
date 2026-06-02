@@ -1,0 +1,265 @@
+{
+  "params": {
+    "vehicle_count": 4,
+    "vehicle_capacity": 22,
+    "battery_capacity": 165.0,
+    "start_soc": 165.0,
+    "speed": 1.0,
+    "energy_per_km": 1.0,
+    "distance_cost": 1.0,
+    "charging_time_weight": 0.2,
+    "big_m": 10000.0
+  },
+  "depot": {
+    "id": "D0",
+    "x": 50,
+    "y": 50,
+    "ready": 0,
+    "due": 300,
+    "service": 0
+  },
+  "customers": [
+    {
+      "id": "C1",
+      "x": 20,
+      "y": 65,
+      "demand": 4,
+      "ready": 10,
+      "due": 120,
+      "service": 10
+    },
+    {
+      "id": "C2",
+      "x": 25,
+      "y": 20,
+      "demand": 3,
+      "ready": 20,
+      "due": 140,
+      "service": 10
+    },
+    {
+      "id": "C3",
+      "x": 75,
+      "y": 70,
+      "demand": 5,
+      "ready": 30,
+      "due": 180,
+      "service": 10
+    },
+    {
+      "id": "C4",
+      "x": 80,
+      "y": 25,
+      "demand": 2,
+      "ready": 40,
+      "due": 220,
+      "service": 10
+    },
+    {
+      "id": "C5",
+      "x": 15,
+      "y": 50,
+      "demand": 4,
+      "ready": 35,
+      "due": 170,
+      "service": 10
+    },
+    {
+      "id": "C6",
+      "x": 35,
+      "y": 85,
+      "demand": 3,
+      "ready": 50,
+      "due": 200,
+      "service": 10
+    },
+    {
+      "id": "C7",
+      "x": 65,
+      "y": 60,
+      "demand": 4,
+      "ready": 60,
+      "due": 210,
+      "service": 10
+    },
+    {
+      "id": "C8",
+      "x": 85,
+      "y": 55,
+      "demand": 2,
+      "ready": 70,
+      "due": 230,
+      "service": 10
+    },
+    {
+      "id": "C9",
+      "x": 55,
+      "y": 15,
+      "demand": 5,
+      "ready": 80,
+      "due": 250,
+      "service": 10
+    },
+    {
+      "id": "C10",
+      "x": 40,
+      "y": 35,
+      "demand": 3,
+      "ready": 45,
+      "due": 190,
+      "service": 10
+    },
+    {
+      "id": "C11",
+      "x": 12,
+      "y": 72,
+      "demand": 2,
+      "ready": 55,
+      "due": 210,
+      "service": 10
+    },
+    {
+      "id": "C12",
+      "x": 18,
+      "y": 30,
+      "demand": 4,
+      "ready": 65,
+      "due": 220,
+      "service": 10
+    },
+    {
+      "id": "C13",
+      "x": 30,
+      "y": 60,
+      "demand": 3,
+      "ready": 75,
+      "due": 225,
+      "service": 10
+    },
+    {
+      "id": "C14",
+      "x": 48,
+      "y": 78,
+      "demand": 5,
+      "ready": 90,
+      "due": 245,
+      "service": 10
+    },
+    {
+      "id": "C15",
+      "x": 58,
+      "y": 52,
+      "demand": 4,
+      "ready": 95,
+      "due": 250,
+      "service": 10
+    },
+    {
+      "id": "C16",
+      "x": 68,
+      "y": 88,
+      "demand": 2,
+      "ready": 100,
+      "due": 260,
+      "service": 10
+    },
+    {
+      "id": "C17",
+      "x": 72,
+      "y": 35,
+      "demand": 5,
+      "ready": 85,
+      "due": 240,
+      "service": 10
+    },
+    {
+      "id": "C18",
+      "x": 88,
+      "y": 18,
+      "demand": 3,
+      "ready": 110,
+      "due": 275,
+      "service": 10
+    },
+    {
+      "id": "C19",
+      "x": 92,
+      "y": 62,
+      "demand": 4,
+      "ready": 115,
+      "due": 280,
+      "service": 10
+    },
+    {
+      "id": "C20",
+      "x": 34,
+      "y": 12,
+      "demand": 2,
+      "ready": 70,
+      "due": 215,
+      "service": 10
+    }
+  ],
+  "stations": [
+    {
+      "id": "S1",
+      "x": 45,
+      "y": 20,
+      "ready": 0,
+      "due": 300,
+      "service": 0,
+      "charge_rate": 2.0,
+      "max_visits": 2
+    },
+    {
+      "id": "S2",
+      "x": 60,
+      "y": 80,
+      "ready": 0,
+      "due": 300,
+      "service": 0,
+      "charge_rate": 1.5,
+      "max_visits": 2
+    },
+    {
+      "id": "S3",
+      "x": 20,
+      "y": 40,
+      "ready": 0,
+      "due": 300,
+      "service": 0,
+      "charge_rate": 1.8,
+      "max_visits": 2
+    },
+    {
+      "id": "S4",
+      "x": 78,
+      "y": 40,
+      "ready": 0,
+      "due": 300,
+      "service": 0,
+      "charge_rate": 2.2,
+      "max_visits": 2
+    },
+    {
+      "id": "S5",
+      "x": 30,
+      "y": 75,
+      "ready": 0,
+      "due": 300,
+      "service": 0,
+      "charge_rate": 1.7,
+      "max_visits": 3
+    },
+    {
+      "id": "S6",
+      "x": 90,
+      "y": 45,
+      "ready": 0,
+      "due": 300,
+      "service": 0,
+      "charge_rate": 2.0,
+      "max_visits": 3
+    }
+  ]
+}
